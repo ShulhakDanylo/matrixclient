@@ -1,0 +1,84 @@
+.register-modal {
+    width: 28.125rem;
+}
+
+.register-modal__header {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.register-modal__title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin: 0 0 0.5rem 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.register-modal__subtitle {
+    font-size: 1rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+.register-modal__form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* Поля вводу */
+.register-modal__form input {
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+.register-modal__form input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+/* Помилки */
+.register-modal__form .error-text {
+    font-size: 0.875rem;
+    color: #dc2626;
+}
+
+/* Кнопка відправки */
+.register-modal__form .btn-submit {
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.register-modal__form .btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* Футер */
+.register-modal__footer {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.register-modal__footer .link-button {
+    background: none;
+    border: none;
+    color: #667eea;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: underline;
+}
